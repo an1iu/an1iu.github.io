@@ -57,7 +57,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--s
 .home-page a { color: inherit; text-decoration: none; }
 .home-page a:hover img { box-shadow: none; }
 .home-page strong { font-weight: 600; }
-.home-page .icon { display: block; flex: 0 0 auto; width: 16px; height: 16px; }
+.home-page .icon { display: block; flex: 0 0 auto; width: 16px; height: 16px; fill: none; }
 .home-page p a { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: text-decoration-color .2s var(--ease); }
 .home-page p a:hover { text-decoration-color: currentColor; }
 
