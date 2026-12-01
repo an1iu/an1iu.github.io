@@ -72,7 +72,7 @@ redirect_from:
         <div>
           <h3>Institute of Automation, Chinese Academy of Sciences</h3>
           <p>M.S., Pattern Recognition and Intelligent Systems · <a href="https://mais.ia.ac.cn/" target="_blank" rel="noopener noreferrer">MAIS</a></p>
-          <p><em>Supervised by Assoc. Prof. <a href="https://www.ia.cas.cn/rcdw/fyjy/202404/t20240422_7129937.html" target="_blank" rel="noopener noreferrer">Fulin Tang</a></em></p>
+          <p><em>Supervised by Assoc. Prof. <a href="https://www.ia.cas.cn/rcdw/fyjy/202404/t20240422_7129937.html" target="_blank" rel="noopener noreferrer">Fulin Tang</a> and Prof. <a href="https://people.ucas.ac.cn/~chengjian" target="_blank" rel="noopener noreferrer">Jian Cheng</a></em></p>
         </div>
         <time>2026 – Present</time>
       </li>

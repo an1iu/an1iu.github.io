@@ -1,7 +1,7 @@
-# Newest first. Wrap your own name in <strong> in `authors`.
+# Displayed in the order below. Wrap your own name in <strong> in `authors`.
 # Optional fields: award, code, image, wechat, wechat_label.
 - title: "HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation"
-  venue: "arXiv 2026"
+  venue: "AAAI 2027"
   authors: "<strong>An Liu</strong>, Bingxi Liu, Hongyu Ding, Yixuan Jiang, Yaran Chen, Fulin Tang, Cong Leng, Hong Zhang, Jian Cheng"
   image: "images/ham-vln-web.jpg"
   url: "https://an1iu.github.io/HAM-VLN/"
@@ -11,13 +11,6 @@
   wechat: "https://mp.weixin.qq.com/s/hMnEcW4cQ9IgvsEgE9NyPg"
   wechat_label: "视觉语言导航"
 
-- title: "GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation"
-  venue: "arXiv 2026"
-  authors: "Yixuan Jiang, Wentong Li, <strong>An Liu</strong>, Zihao Xin, Fulin Tang, Cong Leng, Yang Gao, Jian Cheng"
-  image: "images/geoscaffold.png"
-  url: "https://arxiv.org/abs/2610.02697"
-  paper: "https://arxiv.org/pdf/2610.02697"
-
 - title: "MT-PCR: A Hybrid Mamba-Transformer with Spatial Serialization for Hierarchical Point Cloud Registration"
   venue: "CVM 2026"
   award: "Best Paper"
@@ -26,3 +19,10 @@
   url: "https://arxiv.org/abs/2506.13183"
   paper: "https://arxiv.org/pdf/2506.13183"
   code: "https://github.com/an1iu/MT-PCR"
+
+- title: "GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation"
+  venue: "arXiv 2026"
+  authors: "Yixuan Jiang, Wentong Li, <strong>An Liu</strong>, Zihao Xin, Fulin Tang, Cong Leng, Yang Gao, Jian Cheng"
+  image: "images/geoscaffold.png"
+  url: "https://arxiv.org/abs/2610.02697"
+  paper: "https://arxiv.org/pdf/2610.02697"
