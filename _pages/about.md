@@ -61,6 +61,14 @@ redirect_from:
         </div>
         <time datetime="2026-11">2026.11–Present</time>
       </li>
+      <li>
+        <span class="timeline__logo timeline__logo--engineai"><img src="images/engineai-logo.png" alt="" loading="lazy"></span>
+        <div>
+          <h3>EngineAI</h3>
+          <p>Research Intern</p>
+        </div>
+        <time>2026.04–2026.10</time>
+      </li>
     </ol>
   </section>
 
