@@ -36,9 +36,9 @@ redirect_from:
           {% if pub.image %}<a class="pub__figure" href="{{ pub.url }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="{{ pub.image }}" alt="" loading="lazy"></a>{% endif %}
           <div class="pub__body">
             <p class="pub__meta"><span>{{ pub.venue }}</span>{% if pub.award %}<span class="tag">{% include icon.html name="award" %} {{ pub.award }}</span>{% endif %}</p>
-            <h3 class="pub__title"><a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a></h3>
+            <h3 class="pub__title{% if pub.fill_line == 'title' %} fill-line{% endif %}"><a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a></h3>
             {% assign authors = pub.authors | split: ', ' %}
-            <p class="pub__authors">
+            <p class="pub__authors{% if pub.fill_line == 'authors' %} fill-line{% endif %}">
               {% for author in authors %}<span>{{ author }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}
             </p>
             <p class="pub__links">

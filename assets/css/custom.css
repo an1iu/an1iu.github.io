@@ -6,6 +6,10 @@
   --line: #e4e2dc;
   --ink: #1d1d1b;
   --ink-2: #5c5b57; /* secondary text, 6.5:1 on --bg */
+  --award-bg: linear-gradient(110deg, #f4e4bf, #fcf5e2 46%, #f1dfb5);
+  --award-edge: #dfc68e;
+  --award-ink: #704d1b;
+  --award-gold: #c99b48;
 
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
@@ -96,15 +100,30 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--s
 .pubs { display: grid; gap: var(--s5); }
 .pub { display: grid; grid-template-columns: min(33%, 224px) minmax(0, 1fr); gap: var(--s3); align-items: center; }
 .pub__body { grid-column: -2; }
+.pub__title:not(.fill-line), .pub__authors:not(.fill-line) { text-wrap: pretty; }
 .home-page .pub__figure { display: block; width: 100%; aspect-ratio: 10 / 7; padding: var(--s-1); border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
 .pub__figure img { width: 100%; height: 100%; object-fit: contain; }
 .home-page .pub__meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
-.home-page .tag { display: inline-flex; align-items: center; gap: 6px; height: 22px; padding: 0 var(--s0); border-radius: 999px; background: var(--line); color: var(--ink); font-size: var(--text-small); font-weight: 500; letter-spacing: .01em; }
-.tag .icon { width: 13px; height: 13px; }
-.home-page .pub__title { margin-top: var(--s0); font-family: var(--sans); font-size: var(--text-body); font-weight: 550; letter-spacing: -.005em; line-height: 1.5; text-wrap: pretty; }
+.home-page .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  height: 22px;
+  padding: 0 var(--s0) 0 5px;
+  border-radius: 999px;
+  background: var(--award-bg);
+  box-shadow: inset 0 0 0 1px var(--award-edge);
+  color: var(--award-ink);
+  font-size: var(--text-small);
+  font-weight: 500;
+  letter-spacing: .01em;
+}
+.tag .icon { width: 18px; height: 18px; }
+.tag .icon circle { fill: var(--award-gold); }
+.home-page .pub__title { margin-top: var(--s0); font-family: var(--sans); font-size: var(--text-body); font-weight: 550; letter-spacing: -.005em; line-height: 1.5; }
 .home-page .pub__title a { transition: color .2s var(--ease); }
 .home-page .pub__title a:hover { color: var(--ink-2); }
-.home-page .pub__authors { margin-top: var(--s0); color: var(--ink-2); font-size: var(--text-secondary); line-height: 1.65; text-wrap: pretty; }
+.home-page .pub__authors { margin-top: var(--s0); color: var(--ink-2); font-size: var(--text-secondary); line-height: 1.65; }
 .pub__authors span { white-space: nowrap; }
 .pub__authors strong { color: var(--ink); }
 .home-page .pub__links { display: flex; flex-wrap: wrap; gap: var(--s-1) clamp(var(--s2), 2vw, var(--s3)); margin-top: var(--s1); }

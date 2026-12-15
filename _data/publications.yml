@@ -1,5 +1,6 @@
 # Displayed in the order below. Wrap your own name in <strong> in `authors`.
 # Optional fields: award, code, image, wechat, wechat_label.
+# Set fill_line to "title" or "authors" to allow one word or name on the last line.
 - title: "HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation"
   venue: "AAAI 2027"
   authors: "<strong>An Liu</strong>, Bingxi Liu, Hongyu Ding, Yixuan Jiang, Yaran Chen, Fulin Tang, Cong Leng, Hong Zhang, Jian Cheng"
@@ -13,6 +14,7 @@
 
 - title: "MT-PCR: A Hybrid Mamba-Transformer with Spatial Serialization for Hierarchical Point Cloud Registration"
   venue: "CVM 2026"
+  fill_line: authors
   award: "Best Paper Award"
   authors: "Bingxi Liu*, <strong>An Liu*</strong>, Hao Chen, Huaqi Tao, Jinqiang Cui, Yiqun Wang†, Hong Zhang†"
   image: "images/mtpcr.png"
@@ -20,7 +22,8 @@
   paper: "https://arxiv.org/pdf/2506.13183"
   code: "https://github.com/an1iu/MT-PCR"
 
-- title: "GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation"
+- title: "ScaffoldNav: Geometric Scaffolding for Efficient Vision-Language Navigation"
+  fill_line: title
   venue: "arXiv 2026"
   authors: "Yixuan Jiang, Wentong Li, <strong>An Liu</strong>, Zihao Xin, Fulin Tang, Cong Leng, Yang Gao, Jian Cheng"
   image: "images/geoscaffold.png"
