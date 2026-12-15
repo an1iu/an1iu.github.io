@@ -24,10 +24,7 @@ redirect_from:
 
   <section class="section" id="about" aria-labelledby="about-title">
     <h2 id="about-title">About Me</h2>
-    <div class="about__copy">
-      <p>M.S. student at the Institute of Automation, Chinese Academy of Sciences.</p>
-      <p>I study intelligent agents that perceive, reason, and act in the physical world, with a particular focus on Embodied&nbsp;AI, Agentic&nbsp;Systems, and World&nbsp;Models.</p>
-    </div>
+    <p class="about__copy">I’m a master’s student at the Institute of Automation, Chinese Academy of Sciences, where I study how AI agents perceive, reason, and act in the physical world. I’m particularly interested in embodied&nbsp;AI, agentic&nbsp;systems, and world&nbsp;models.</p>
   </section>
 
   <section class="section" id="publications" aria-labelledby="publications-title">
