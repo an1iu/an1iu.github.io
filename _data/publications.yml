@@ -13,7 +13,7 @@
 
 - title: "MT-PCR: A Hybrid Mamba-Transformer with Spatial Serialization for Hierarchical Point Cloud Registration"
   venue: "CVM 2026"
-  award: "Best Paper"
+  award: "Best Paper Award"
   authors: "Bingxi Liu*, <strong>An Liu*</strong>, Hao Chen, Huaqi Tao, Jinqiang Cui, Yiqun Wang†, Hong Zhang†"
   image: "images/mtpcr.png"
   url: "https://arxiv.org/abs/2506.13183"
