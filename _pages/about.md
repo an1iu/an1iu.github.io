@@ -9,25 +9,29 @@ redirect_from:
 ---
 
 <div class="home-page">
-  <section class="hero" id="about" aria-labelledby="home-title">
-    <figure class="hero__portrait">
-      <img src="{{ site.author.avatar }}" alt="Portrait of An Liu" width="480" height="600" fetchpriority="high">
-      <figcaption>{% include icon.html name="pin" %} Beijing, China</figcaption>
-    </figure>
+  <section class="hero" aria-labelledby="home-title">
+    <img class="hero__portrait" src="{{ site.author.avatar }}" alt="Portrait of An Liu" width="480" height="600" fetchpriority="high">
     <div class="hero__copy">
       <h1 id="home-title">An Liu <span lang="zh">刘安</span></h1>
-      <p class="hero__lede">M.S. student at the Institute of Automation, Chinese Academy of Sciences.</p>
-      <p class="hero__intro">I study intelligent agents that perceive, reason, and act in the physical world, with a particular focus on Embodied AI, Agentic Systems, and World Models.</p>
-      <div class="actions" aria-label="Profile links">
-        <a class="button button--primary" href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %} Email</a>
-        <a class="button" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="scholar" %} Scholar</a>
-        <a class="button" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} GitHub</a>
-      </div>
+      <p class="hero__location">{% include icon.html name="pin" %} Beijing, China</p>
+    </div>
+    <nav class="hero__links" aria-label="Profile links">
+      <a href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %} Email</a>
+      <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="scholar" %} Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} GitHub</a>
+    </nav>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About Me</h2>
+    <div class="about__copy">
+      <p>M.S. student at the Institute of Automation, Chinese Academy of Sciences.</p>
+      <p>I study intelligent agents that perceive, reason, and act in the physical world, with a particular focus on Embodied&nbsp;AI, Agentic&nbsp;Systems, and World&nbsp;Models.</p>
     </div>
   </section>
 
   <section class="section" id="publications" aria-labelledby="publications-title">
-    <h2 id="publications-title">Publication</h2>
+    <h2 id="publications-title">Publications</h2>
     <div>
       <ol class="pubs">
         {% for pub in site.data.publications %}
@@ -36,7 +40,10 @@ redirect_from:
           <div class="pub__body">
             <p class="pub__meta"><span>{{ pub.venue }}</span>{% if pub.award %}<span class="tag">{% include icon.html name="award" %} {{ pub.award }}</span>{% endif %}</p>
             <h3 class="pub__title"><a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a></h3>
-            <p class="pub__authors">{{ pub.authors }}</p>
+            {% assign authors = pub.authors | split: ', ' %}
+            <p class="pub__authors">
+              {% for author in authors %}<span>{{ author }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}
+            </p>
             <p class="pub__links">
               {% if pub.paper %}<a href="{{ pub.paper }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="paper" %} Paper</a>{% endif %}
               {% if pub.project %}<a href="{{ pub.project }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="link" %} Project</a>{% endif %}
@@ -102,6 +109,6 @@ redirect_from:
 
   <footer class="site-footer">
     <p>© {{ site.time | date: '%Y' }} An Liu</p>
-    <a class="to-top" href="#about" target="_self">Back to top {% include icon.html name="arrow" %}</a>
+    <a class="to-top" href="#main" target="_self" data-ss-opts='{"offset":-96}'>Back to top {% include icon.html name="arrow" %}</a>
   </footer>
 </div>

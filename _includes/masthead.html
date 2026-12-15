@@ -5,7 +5,7 @@
         <a class="profile-nav__brand" href="{{ '/' | relative_url }}" target="_self" aria-label="An Liu, home">An Liu</a>
         <ul class="profile-nav__links">
           {% for link in site.data.navigation.main offset:1 %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self" data-ss-opts='{"offset":-72}'>{{ link.title }}</a></li>
           {% endfor %}
         </ul>
     </nav>
